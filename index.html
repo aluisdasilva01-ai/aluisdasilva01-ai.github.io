@@ -170,20 +170,6 @@
             margin-bottom: 0;
         }
 
-        .subtitulo-bloco {
-            font-size: 0.98rem;
-            color: var(--text-main);
-            margin: 22px 0 12px 0;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-weight: 600;
-        }
-
-        .subtitulo-bloco i {
-            color: var(--accent);
-        }
-
         /* Badges de Stack */
         .stack-grid {
             display: grid;
@@ -199,6 +185,10 @@
             display: flex;
             align-items: flex-start;
             gap: 12px;
+        }
+
+        .stack-card.destaque-largura {
+            grid-column: 1 / -1;
         }
 
         .stack-card i {
@@ -385,18 +375,18 @@
         <!-- Sobre Mim -->
         <section class="secao">
             <h2><i class="fa-solid fa-user"></i> Sobre Mim</h2>
-            <p class="destaque-frase">Combino raciocínio lógico, precisão técnica e comunicação clara para desenvolver sistemas, organizar dados e resolver problemas reais.</p>
+            <p class="destaque-frase">Transformo informação bruta em sistemas e dados organizados, confiáveis e prontos para uso.</p>
             <p class="texto-comum">
-                Sou estudante de Sistemas de Informação com foco em <strong>Desenvolvimento de Sistemas, Banco de Dados e Suporte Técnico</strong>. Construí minha rotina com disciplina, método e atenção aos detalhes — unindo perfil executor e analítico para entregar soluções confiáveis, bem documentadas e fáceis de usar.
+                Estudante de Sistemas de Informação, construí minha trajetória com disciplina, método e foco absoluto na qualidade do que entrego. Acredito que nenhum sistema, relatório ou atendimento funciona bem se a base de dados e o código não forem tratados com o cuidado que merecem — e é exatamente nesse ponto que eu quero atuar.
             </p>
             <p class="texto-comum">
-                Busco uma oportunidade de <strong>estágio em Tecnologia da Informação</strong> onde eu possa contribuir no desenvolvimento e manutenção de sistemas e bancos de dados, apoiar usuários na resolução de problemas de software e evoluir continuamente junto à equipe.
+                Não busco só "aprender ferramentas": busco dominar o processo de estruturar sistemas, organizar bancos de dados e ajudar usuários a resolver problemas reais de software. Quero contribuir em uma equipe de tecnologia onde eu possa aplicar minha organização e disciplina, aprender com profissionais experientes e entregar resultados confiáveis no dia a dia.
             </p>
         </section>
 
-        <!-- Habilidades Técnicas -->
+        <!-- Habilidades Técnicas e Idiomas -->
         <section class="secao">
-            <h2><i class="fa-solid fa-layer-group"></i> Stack & Habilidades Técnicas</h2>
+            <h2><i class="fa-solid fa-layer-group"></i> Stack, Habilidades & Idiomas</h2>
 
             <div class="stack-grid">
                 <div class="stack-card">
@@ -427,14 +417,14 @@
                     <i class="fa-solid fa-file-excel"></i>
                     <div>
                         <strong>Excel</strong>
-                        <span>Fórmulas, tabelas estruturadas, limpeza, validação, filtros e organização de bases de dados.</span>
+                        <span>Fórmulas essenciais, tabelas estruturadas, limpeza, validação, filtros e organização de bases de dados.</span>
                     </div>
                 </div>
 
                 <div class="stack-card">
                     <i class="fa-brands fa-js"></i>
                     <div>
-                        <strong>JavaScript <span class="badge-estudo">Em imersão</span></strong>
+                        <strong>JavaScript <span class="badge-estudo">Em desenvolvimento</span></strong>
                         <span>Fundamentos da linguagem, lógica no front-end e manipulação do DOM para interatividade em sistemas web.</span>
                     </div>
                 </div>
@@ -442,21 +432,30 @@
                 <div class="stack-card">
                     <i class="fa-brands fa-php"></i>
                     <div>
-                        <strong>PHP <span class="badge-estudo">Em imersão</span></strong>
+                        <strong>PHP <span class="badge-estudo">Em desenvolvimento</span></strong>
                         <span>Desenvolvimento back-end web, tratamento de formulários e integração com bancos de dados MySQL.</span>
+                    </div>
+                </div>
+
+                <div class="stack-card destaque-largura">
+                    <i class="fa-solid fa-language"></i>
+                    <div>
+                        <strong>Inglês — Fluency Academy <span class="badge-estudo">Básico + Conversação</span></strong>
+                        <span>Em formação ativa na Fluency Academy, com aulas práticas de conversação para ganhar segurança na comunicação e na leitura de documentações técnicas.</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Como eu trabalho (Alinhado ao DISC + Suporte) -->
+        <!-- Como eu trabalho (Texto original adaptado) -->
         <section class="secao">
-            <h2><i class="fa-solid fa-brain"></i> Perfil Profissional & Como Eu Trabalho</h2>
+            <h2><i class="fa-solid fa-compass"></i> Como Eu Trabalho</h2>
 
             <ul class="lista-pontos">
-                <li><i class="fa-solid fa-bolt"></i><span><strong>Iniciativa e foco em resultados (Executor):</strong> Autonomia para atuar em home office, assumir demandas com responsabilidade e buscar soluções rápidas sem perder a qualidade.</span></li>
-                <li><i class="fa-solid fa-headset"></i><span><strong>Comunicação clara e suporte ao usuário (Relacional):</strong> Facilidade para ouvir, traduzir termos técnicos em linguagem simples e orientar usuários na resolução de problemas de software.</span></li>
-                <li><i class="fa-solid fa-magnifying-glass"></i><span><strong>Precisão, método e documentação (Analítico):</strong> Hábito de testar, validar e documentar cada etapa para evitar retrabalho e garantir sistemas e dados confiáveis.</span></li>
+                <li><i class="fa-solid fa-thumbtack"></i><span><strong>Método antes de velocidade:</strong> prefiro fazer certo uma vez do que rápido e ter que refazer — seja estruturando um banco de dados ou resolvendo um erro de sistema.</span></li>
+                <li><i class="fa-solid fa-thumbtack"></i><span><strong>Tudo documentado:</strong> cada projeto e ajuste tem explicação clara do que foi feito, por quê e como usar, facilitando o suporte e o trabalho em equipe.</span></li>
+                <li><i class="fa-solid fa-thumbtack"></i><span><strong>Validação constante:</strong> sempre testo o resultado final em visão externa para garantir que o sistema e os dados funcionam de verdade para quem vai acessar.</span></li>
+                <li><i class="fa-solid fa-thumbtack"></i><span><strong>Evolução contínua:</strong> um passo de cada vez, dominando cada assunto na prática antes de avançar para o próximo.</span></li>
             </ul>
         </section>
 
