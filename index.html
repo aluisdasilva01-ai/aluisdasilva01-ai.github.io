@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anderson Luis | Estudante de Sistemas de Informação</title>
+    <title>Anderson Luis | Sistemas de Informação & Tecnologia</title>
     <!-- Fontes e ícones -->
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -14,6 +14,7 @@
             --bg-card: #121826;
             --bg-sidebar: #0f1420;
             --accent: #00d9ff;
+            --accent-soft: rgba(0, 217, 255, 0.12);
             --text-main: #f8fafc;
             --text-sub: #94a3b8;
             --border: #1e293b;
@@ -41,10 +42,10 @@
 
         /* Sidebar */
         .sidebar {
-            width: 290px;
+            width: 295px;
             background-color: var(--bg-sidebar);
             border-right: 1px solid var(--border);
-            padding: 40px 25px;
+            padding: 38px 25px;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -64,7 +65,7 @@
             overflow: hidden;
             border: 3px solid var(--accent);
             margin-bottom: 18px;
-            box-shadow: 0 0 20px rgba(0, 217, 255, 0.25);
+            box-shadow: 0 0 22px rgba(0, 217, 255, 0.25);
         }
 
         .foto-perfil img {
@@ -82,13 +83,13 @@
         }
 
         .cargo {
-            font-size: 0.8rem;
-            background: rgba(0, 217, 255, 0.1);
+            font-size: 0.78rem;
+            background: var(--accent-soft);
             color: var(--accent);
             padding: 6px 14px;
             border-radius: 20px;
-            border: 1px solid rgba(0, 217, 255, 0.2);
-            margin-bottom: 28px;
+            border: 1px solid rgba(0, 217, 255, 0.25);
+            margin-bottom: 26px;
             font-family: 'JetBrains Mono', monospace;
             text-align: center;
             line-height: 1.4;
@@ -96,12 +97,12 @@
 
         .info-contato {
             width: 100%;
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--text-sub);
         }
 
         .info-contato p {
-            margin: 12px 0;
+            margin: 11px 0;
             display: flex;
             align-items: center;
             gap: 10px;
@@ -127,10 +128,10 @@
 
         /* Conteúdo Principal */
         .main-content {
-            margin-left: 290px;
+            margin-left: 295px;
             flex: 1;
             padding: 45px 55px;
-            max-width: 1000px;
+            max-width: 1020px;
         }
 
         .secao {
@@ -138,12 +139,12 @@
             border: 1px solid var(--border);
             padding: 32px;
             border-radius: 12px;
-            margin-bottom: 30px;
+            margin-bottom: 28px;
             animation: fadeIn 0.7s ease-out;
         }
 
         h2 {
-            font-size: 1.35rem;
+            font-size: 1.32rem;
             color: var(--accent);
             margin-bottom: 18px;
             display: flex;
@@ -153,16 +154,16 @@
         }
 
         .destaque-frase {
-            font-size: 1.08rem;
+            font-size: 1.06rem;
             font-weight: 600;
             color: var(--text-main);
             margin-bottom: 12px;
         }
 
         .texto-comum {
-            font-size: 0.94rem;
+            font-size: 0.93rem;
             color: var(--text-sub);
-            margin-bottom: 18px;
+            margin-bottom: 16px;
         }
 
         .texto-comum:last-child {
@@ -170,7 +171,7 @@
         }
 
         .subtitulo-bloco {
-            font-size: 1rem;
+            font-size: 0.98rem;
             color: var(--text-main);
             margin: 22px 0 12px 0;
             display: flex;
@@ -183,6 +184,59 @@
             color: var(--accent);
         }
 
+        /* Badges de Stack */
+        .stack-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .stack-card {
+            background-color: #171e2c;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 14px 16px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .stack-card i {
+            color: var(--accent);
+            font-size: 1.15rem;
+            margin-top: 3px;
+            width: 22px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .stack-card strong {
+            display: block;
+            font-size: 0.94rem;
+            color: var(--text-main);
+            margin-bottom: 2px;
+        }
+
+        .stack-card span {
+            font-size: 0.84rem;
+            color: var(--text-sub);
+            line-height: 1.45;
+        }
+
+        .badge-estudo {
+            display: inline-block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            color: var(--accent);
+            background: var(--accent-soft);
+            border: 1px solid rgba(0, 217, 255, 0.25);
+            padding: 1px 7px;
+            border-radius: 10px;
+            margin-left: 6px;
+            vertical-align: middle;
+        }
+
+        /* Listas de diferenciais */
         .lista-pontos {
             list-style: none;
             display: grid;
@@ -190,9 +244,9 @@
         }
 
         .lista-pontos li {
-            font-size: 0.92rem;
+            font-size: 0.91rem;
             color: var(--text-sub);
-            padding: 10px 14px;
+            padding: 11px 14px;
             background-color: #171e2c;
             border: 1px solid var(--border);
             border-radius: 8px;
@@ -215,12 +269,12 @@
         .projetos-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 22px;
+            gap: 20px;
         }
 
         .card-projeto {
             background-color: #171e2c;
-            padding: 24px;
+            padding: 22px;
             border-radius: 10px;
             border: 1px solid var(--border);
             display: flex;
@@ -236,7 +290,7 @@
         }
 
         .card-projeto h3 {
-            font-size: 1.05rem;
+            font-size: 1.03rem;
             margin-bottom: 10px;
             display: flex;
             align-items: center;
@@ -250,17 +304,17 @@
         }
 
         .card-projeto p {
-            font-size: 0.88rem;
+            font-size: 0.87rem;
             color: var(--text-sub);
             margin-bottom: 16px;
-            line-height: 1.6;
+            line-height: 1.55;
         }
 
         .tech-tags {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.75rem;
+            font-size: 0.74rem;
             color: var(--accent);
-            margin-bottom: 18px;
+            margin-bottom: 16px;
         }
 
         .card-projeto a {
@@ -270,7 +324,7 @@
             text-decoration: none;
             border: 1px solid var(--border);
             border-radius: 6px;
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             display: inline-flex;
             align-items: center;
             gap: 8px;
@@ -285,7 +339,7 @@
         }
 
         /* Responsividade */
-        @media (max-width: 850px) {
+        @media (max-width: 900px) {
             body { flex-direction: column; }
             .sidebar {
                 width: 100%;
@@ -299,6 +353,7 @@
                 margin-left: 0;
                 padding: 25px 20px;
             }
+            .stack-grid,
             .projetos-grid {
                 grid-template-columns: 1fr;
             }
@@ -313,13 +368,12 @@
             <img src="https://github.com/aluisdasilva01-ai.png" alt="Foto de Anderson Luis">
         </div>
         <h1>Anderson Luis</h1>
-        <div class="cargo">Estudante de Sistemas de Informação | Focado em Dados</div>
+        <div class="cargo">Estudante de Sistemas de Informação<br>Desenvolvimento, Dados & Suporte</div>
         
         <div class="info-contato">
-            <p><i class="fa-solid fa-graduation-cap"></i> Sistemas de Informação</p>
-            <p><i class="fa-solid fa-location-dot"></i> São Paulo, Brasil</p>
+            <p><i class="fa-solid fa-graduation-cap"></i> Sistemas de Informação (EAD)</p>
+            <p><i class="fa-solid fa-location-dot"></i> São Paulo, Brasil (Home Office)</p>
             <p><i class="fa-brands fa-github"></i> <a href="https://github.com/aluisdasilva01-ai" target="_blank">aluisdasilva01-ai</a></p>
-            <!-- <p><i class="fa-brands fa-kaggle"></i> <a href="#" target="_blank">Kaggle</a></p> -->
             <p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/anderson-deus-14a931165/" target="_blank">LinkedIn</a></p>
             <p><i class="fa-solid fa-envelope"></i> <a href="mailto:a.luisdasilva01@gmail.com">a.luisdasilva01@gmail.com</a></p>
         </div>
@@ -328,92 +382,94 @@
     <!-- Conteúdo Principal -->
     <main class="main-content">
 
-        <!-- Sobre Mim e O que eu busco -->
+        <!-- Sobre Mim -->
         <section class="secao">
             <h2><i class="fa-solid fa-user"></i> Sobre Mim</h2>
-            <p class="destaque-frase">Transformo informação bruta em dados organizados, confiáveis e prontos para uso.</p>
+            <p class="destaque-frase">Combino raciocínio lógico, precisão técnica e comunicação clara para desenvolver sistemas, organizar dados e resolver problemas reais.</p>
             <p class="texto-comum">
-                Estudante de Tecnologia da Informação, construí minha trajetória com disciplina, método e foco absoluto na qualidade do que entrego. Acredito que nenhuma análise, relatório ou decisão funciona bem se a base de registros não for tratada com o cuidado que merece — e é exatamente nesse ponto que eu quero atuar.
-            </p>
-
-            <h3 class="subtitulo-bloco"><i class="fa-solid fa-bullseye"></i> O que eu entrego para o negócio</h3>
-            <ul class="lista-pontos">
-                <li><i class="fa-solid fa-check"></i><span>Estruturação de informações dispersas em conjuntos claros e utilizáveis.</span></li>
-                <li><i class="fa-solid fa-check"></i><span>Validação de registros para eliminar inconsistências e erros silenciosos.</span></li>
-                <li><i class="fa-solid fa-check"></i><span>Limpeza e padronização que evitam retrabalho e garantem segurança nas consultas.</span></li>
-                <li><i class="fa-solid fa-check"></i><span>Documentação completa de cada etapa, para que qualquer pessoa entenda o que foi feito.</span></li>
-            </ul>
-
-            <h3 class="subtitulo-bloco"><i class="fa-solid fa-rocket"></i> O que eu busco</h3>
-            <p class="texto-comum">
-                Oportunidade para aplicar minha organização, disciplina e cuidado com o dado em equipes que valorizam informações confiáveis. Quero crescer na área de <strong>Administração e Qualidade de Dados</strong>, aprendendo com profissionais experientes e entregando resultados que realmente ajudem o negócio a tomar decisões melhores.
+                Sou estudante de Sistemas de Informação com foco em <strong>Desenvolvimento de Sistemas, Banco de Dados e Suporte Técnico</strong>. Construí minha rotina com disciplina, método e atenção aos detalhes — unindo perfil executor e analítico para entregar soluções confiáveis, bem documentadas e fáceis de usar.
             </p>
             <p class="texto-comum">
-                Não busco só "aprender ferramentas": busco dominar o processo de transformar dados desorganizados em um ativo útil para a empresa.
+                Busco uma oportunidade de <strong>estágio em Tecnologia da Informação</strong> onde eu possa contribuir no desenvolvimento e manutenção de sistemas e bancos de dados, apoiar usuários na resolução de problemas de software e evoluir continuamente junto à equipe.
             </p>
         </section>
 
-        <!-- Habilidades e Diferenciais -->
+        <!-- Habilidades Técnicas -->
         <section class="secao">
-            <h2><i class="fa-solid fa-chart-line"></i> Habilidades e Diferenciais</h2>
+            <h2><i class="fa-solid fa-layer-group"></i> Stack & Habilidades Técnicas</h2>
 
-            <h3 class="subtitulo-bloco"><i class="fa-solid fa-screwdriver-wrench"></i> O que estou dominando na prática</h3>
-            <ul class="lista-pontos">
-                <li><i class="fa-solid fa-file-excel"></i><span><strong>Excel avançado:</strong> fórmulas essenciais, tratamentos numéricos, tabelas estruturadas, filtros, ordenação e segmentações.</span></li>
-                <li><i class="fa-solid fa-database"></i><span><strong>SQL básico:</strong> consultas, filtros e relacionamento de tabelas.</span></li>
-                <li><i class="fa-solid fa-code"></i><span><strong>Lógica de programação:</strong> raciocínio estruturado para resolver problemas passo a passo.</span></li>
-                <li><i class="fa-solid fa-magnifying-glass"></i><span><strong>Atenção aos detalhes:</strong> hábito de conferir, testar e validar tudo antes de entregar.</span></li>
-            </ul>
+            <div class="stack-grid">
+                <div class="stack-card">
+                    <i class="fa-brands fa-python"></i>
+                    <div>
+                        <strong>Python</strong>
+                        <span>Lógica de programação, automação de tarefas, manipulação de dados e integração com banco de dados.</span>
+                    </div>
+                </div>
 
-            <h3 class="subtitulo-bloco"><i class="fa-solid fa-brain"></i> Como eu trabalho</h3>
-            <ul class="lista-pontos">
-                <li><i class="fa-solid fa-thumbtack"></i><span><strong>Método antes de velocidade:</strong> prefiro fazer certo uma vez do que rápido e ter que refazer.</span></li>
-                <li><i class="fa-solid fa-thumbtack"></i><span><strong>Tudo documentado:</strong> cada projeto tem explicação clara do que foi feito, por quê e como usar.</span></li>
-                <li><i class="fa-solid fa-thumbtack"></i><span><strong>Validação constante:</strong> sempre testo o resultado final em visão externa para garantir que funciona para quem vai acessar.</span></li>
-                <li><i class="fa-solid fa-thumbtack"></i><span><strong>Evolução contínua:</strong> um passo de cada vez, dominando cada assunto antes de avançar para o próximo.</span></li>
-            </ul>
+                <div class="stack-card">
+                    <i class="fa-solid fa-database"></i>
+                    <div>
+                        <strong>SQL & MySQL</strong>
+                        <span>Modelagem relacional, criação de tabelas, consultas, filtros e extração de informações confiáveis.</span>
+                    </div>
+                </div>
 
-            <h3 class="subtitulo-bloco"><i class="fa-solid fa-book-open"></i> Jornada de aprendizado no momento</h3>
+                <div class="stack-card">
+                    <i class="fa-brands fa-html5"></i>
+                    <div>
+                        <strong>HTML5 & CSS3</strong>
+                        <span>Estruturação semântica de páginas web, layouts responsivos e interfaces organizadas.</span>
+                    </div>
+                </div>
+
+                <div class="stack-card">
+                    <i class="fa-solid fa-file-excel"></i>
+                    <div>
+                        <strong>Excel</strong>
+                        <span>Fórmulas, tabelas estruturadas, limpeza, validação, filtros e organização de bases de dados.</span>
+                    </div>
+                </div>
+
+                <div class="stack-card">
+                    <i class="fa-brands fa-js"></i>
+                    <div>
+                        <strong>JavaScript <span class="badge-estudo">Em imersão</span></strong>
+                        <span>Fundamentos da linguagem, lógica no front-end e manipulação do DOM para interatividade em sistemas web.</span>
+                    </div>
+                </div>
+
+                <div class="stack-card">
+                    <i class="fa-brands fa-php"></i>
+                    <div>
+                        <strong>PHP <span class="badge-estudo">Em imersão</span></strong>
+                        <span>Desenvolvimento back-end web, tratamento de formulários e integração com bancos de dados MySQL.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como eu trabalho (Alinhado ao DISC + Suporte) -->
+        <section class="secao">
+            <h2><i class="fa-solid fa-brain"></i> Perfil Profissional & Como Eu Trabalho</h2>
+
             <ul class="lista-pontos">
-                <li><i class="fa-solid fa-diamond"></i><span>Excel do básico ao avançado (fórmulas, Power Query, Tabelas Dinâmicas e Dashboards)</span></li>
-                <li><i class="fa-solid fa-diamond"></i><span>Banco de Dados e MySQL</span></li>
-                <li><i class="fa-solid fa-diamond"></i><span>Lógica de programação e Python para manipulação de dados</span></li>
-                <li><i class="fa-solid fa-diamond"></i><span>Power BI para visualização e relatórios</span></li>
+                <li><i class="fa-solid fa-bolt"></i><span><strong>Iniciativa e foco em resultados (Executor):</strong> Autonomia para atuar em home office, assumir demandas com responsabilidade e buscar soluções rápidas sem perder a qualidade.</span></li>
+                <li><i class="fa-solid fa-headset"></i><span><strong>Comunicação clara e suporte ao usuário (Relacional):</strong> Facilidade para ouvir, traduzir termos técnicos em linguagem simples e orientar usuários na resolução de problemas de software.</span></li>
+                <li><i class="fa-solid fa-magnifying-glass"></i><span><strong>Precisão, método e documentação (Analítico):</strong> Hábito de testar, validar e documentar cada etapa para evitar retrabalho e garantir sistemas e dados confiáveis.</span></li>
             </ul>
         </section>
 
-        <!-- Projetos -->
+        <!-- Projetos em Destaque -->
         <section class="secao">
             <h2><i class="fa-solid fa-folder-open"></i> Projetos em Destaque</h2>
 
             <div class="projetos-grid">
                 <div class="card-projeto">
                     <div>
-                        <h3><i class="fa-solid fa-file-excel"></i> Projetos Práticos Excel</h3>
-                        <p>Exercícios práticos de Excel focados em organização, limpeza, validação e filtragem de dados, com explicações de cada etapa aplicada.</p>
-                        <div class="tech-tags">#excel #dados #analisededados</div>
-                    </div>
-                    <a href="https://github.com/aluisdasilva01-ai/projetos_praticos_Excel" target="_blank">
-                        <i class="fa-brands fa-github"></i> Ver Código
-                    </a>
-                </div>
-
-                <div class="card-projeto">
-                    <div>
-                        <h3><i class="fa-brands fa-python"></i> Python Problem Solving</h3>
-                        <p>Resolução de desafios e exercícios práticos em Python voltados para lógica, automação e manipulação de dados.</p>
-                        <div class="tech-tags">#python #logica #automacao</div>
-                    </div>
-                    <a href="https://github.com/aluisdasilva01-ai/python-problem-solving" target="_blank">
-                        <i class="fa-brands fa-github"></i> Ver Código
-                    </a>
-                </div>
-
-                <div class="card-projeto">
-                    <div>
                         <h3><i class="fa-solid fa-database"></i> MySQL com Python</h3>
-                        <p>Exercícios e projetos integrando modelagem de banco de dados, consultas em MySQL e automação com Python.</p>
-                        <div class="tech-tags">#mysql #sql #python #bancodedados</div>
+                        <p>Modelagem de banco de dados, consultas em MySQL e scripts em Python integrando lógica de programação com persistência de dados.</p>
+                        <div class="tech-tags">#sql #mysql #python #bancodedados</div>
                     </div>
                     <a href="https://github.com/aluisdasilva01-ai/curso-mysql-com-python" target="_blank">
                         <i class="fa-brands fa-github"></i> Ver Código
@@ -422,9 +478,42 @@
 
                 <div class="card-projeto">
                     <div>
+                        <h3><i class="fa-brands fa-python"></i> Python Problem Solving</h3>
+                        <p>Resolução de desafios práticos de programação em Python com foco em raciocínio lógico, estruturas de controle e automação.</p>
+                        <div class="tech-tags">#python #logica #resolucaodeproblemas</div>
+                    </div>
+                    <a href="https://github.com/aluisdasilva01-ai/python-problem-solving" target="_blank">
+                        <i class="fa-brands fa-github"></i> Ver Código
+                    </a>
+                </div>
+
+                <div class="card-projeto">
+                    <div>
+                        <h3><i class="fa-solid fa-file-excel"></i> Projetos Práticos Excel</h3>
+                        <p>Exercícios práticos focados em organização, limpeza, validação e filtragem de dados, com documentação clara de cada etapa aplicada.</p>
+                        <div class="tech-tags">#excel #dados #validacao</div>
+                    </div>
+                    <a href="https://github.com/aluisdasilva01-ai/projetos_praticos_Excel" target="_blank">
+                        <i class="fa-brands fa-github"></i> Ver Código
+                    </a>
+                </div>
+
+                <div class="card-projeto">
+                    <div>
+                        <h3><i class="fa-solid fa-globe"></i> Portfólio Web (HTML & CSS)</h3>
+                        <p>Desenvolvimento de página responsiva em HTML5 e CSS3 puro, estruturada para apresentar projetos técnicos e facilitar o contato profissional.</p>
+                        <div class="tech-tags">#html5 #css3 #web #responsivo</div>
+                    </div>
+                    <a href="https://github.com/aluisdasilva01-ai/aluisdasilva01-ai.github.io" target="_blank">
+                        <i class="fa-brands fa-github"></i> Ver Código
+                    </a>
+                </div>
+
+                <div class="card-projeto">
+                    <div>
                         <h3><i class="fa-solid fa-code"></i> Estudos de Lógica (VisuAlg)</h3>
-                        <p>Coleção de algoritmos e exercícios práticos de lógica de programação desenvolvidos em VisuAlg.</p>
-                        <div class="tech-tags">#logica #algoritmos #visualg</div>
+                        <p>Coleção de algoritmos estruturados para fortalecer a base de raciocínio lógico aplicada ao desenvolvimento de sistemas.</p>
+                        <div class="tech-tags">#logica #algoritmos #fundamentos</div>
                     </div>
                     <a href="https://github.com/aluisdasilva01-ai/estudos-logica-visualg" target="_blank">
                         <i class="fa-brands fa-github"></i> Ver Código
@@ -434,21 +523,10 @@
                 <div class="card-projeto">
                     <div>
                         <h3><i class="fa-solid fa-bolt"></i> Segredos da Alta Performance</h3>
-                        <p>Resumos, anotações, exercícios e práticas organizados por unidades do curso de produtividade e alta performance.</p>
-                        <div class="tech-tags">#produtividade #performance #organizacao</div>
+                        <p>Resumos e práticas de produtividade, organização e gestão de tempo aplicados à rotina de estudos e trabalho remoto.</p>
+                        <div class="tech-tags">#produtividade #organizacao #homeoffice</div>
                     </div>
                     <a href="https://github.com/aluisdasilva01-ai/segredos-da-alta-performance" target="_blank">
-                        <i class="fa-brands fa-github"></i> Ver Código
-                    </a>
-                </div>
-
-                <div class="card-projeto">
-                    <div>
-                        <h3><i class="fa-solid fa-globe"></i> Portfólio Pessoal (GitHub Pages)</h3>
-                        <p>Site responsivo desenvolvido em HTML e CSS puro para centralizar projetos de dados, programação e contatos profissionais.</p>
-                        <div class="tech-tags">#html #css #portfolio</div>
-                    </div>
-                    <a href="https://github.com/aluisdasilva01-ai/aluisdasilva01-ai.github.io" target="_blank">
                         <i class="fa-brands fa-github"></i> Ver Código
                     </a>
                 </div>
